@@ -19,7 +19,7 @@ export default function Home() {
 
         <section id="work">
           <h2>Projects</h2>
-          <ul className="grid">
+          <ul className="list">
             {projects.map((p) => (
               <li key={p.slug}>
                 <div className="row">
