@@ -34,6 +34,11 @@ p { margin: 0 0 16px; }
 .header nav { display: flex; gap: 20px; }
 
 section { margin-bottom: 72px; }
+.button {
+  display: inline-block; margin-top: 8px; padding: 10px 20px;
+  background: #000; color: #fff; text-decoration: none; font-weight: 500;
+}
+.button:hover { background: #333; }
 .intro p { font-size: 17px; line-height: 1.45; }
 
 .list { list-style: none; margin: 0; padding: 0; }

@@ -12,9 +12,12 @@ export default function Home() {
         <section className="intro">
           <h1>{person.name}</h1>
           <p>
-            I make software in Berlin: apps for the Mac, tools for the browser, and notes on how
-            frontends are built.
+            Software engineer in Berlin, turning complex domains into software that works. Telecom,
+            petrochemicals, real estate and fintech at work; utility tools and mini games for fun.
           </p>
+          <a className="button" href={`mailto:${person.email}?subject=${encodeURIComponent("Hiring enquiry")}`}>
+            Hire me
+          </a>
         </section>
 
         <section id="work">

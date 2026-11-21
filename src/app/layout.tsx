@@ -15,7 +15,7 @@ const clash = localFont({
 export const metadata: Metadata = {
   title: person.name,
   description:
-    "Apps for the Mac, tools for the browser, and notes on how frontends are built, by Pradeep Kancharla in Berlin.",
+    "Pradeep Kancharla, software engineer in Berlin. Complex systems for telecom, petrochemicals, real estate and fintech; utility tools and mini games in his own time.",
 }
 
 export const viewport: Viewport = { themeColor: "#ffffff" }
