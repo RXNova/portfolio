@@ -18,6 +18,15 @@ export interface Project {
 /** The work index on the home page, newest and most finished first. */
 export const projects: Project[] = [
   {
+    slug: "liveview",
+    name: "LiveView",
+    kind: "Apple TV app",
+    year: "2026",
+    description:
+      "Your iPhone or iPad camera, live and full screen on Apple TV. Zoom, Center Stage, reactions and video effects from the remote; nothing is recorded.",
+    links: [{ label: "Code", href: "https://github.com/RXNova/LiveView" }],
+  },
+  {
     slug: "retro14",
     name: "Retro14",
     kind: "Web app",
